@@ -10,7 +10,7 @@
     "test:desktop": "playwright test -c playwright.config.ts --project=desktop"
   },
   "devDependencies": {
-    "@playwright/test": "^1.61.1",
+    "@playwright/test": "^1.62.0",
     "@srsholmes/tauri-playwright": "^0.4.1"
   }
 }
